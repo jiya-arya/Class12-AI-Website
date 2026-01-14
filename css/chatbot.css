@@ -1,0 +1,410 @@
+/* section 1  */
+.section-1 {
+   height: 600px;
+   width: 100%;
+}
+
+.section-1-content {
+   max-width: 1920px;
+   height: 100%;
+   margin: auto;
+   background-color: #f5f4f3;
+   position: relative;
+
+   .title1 {
+       position: absolute;
+       left: 8%;
+       top: 15%;
+       font-size: 3em;
+       text-transform: capitalize;
+
+       h1 {
+           color: #14819c;
+           font-weight: bolder;
+       }
+
+       h2 {
+           color: #222222e3;
+       }
+
+       p {
+           font-size: .8em;
+           width: 40%;
+           color: #222222bd;
+           margin-top: 1%;
+       }
+   }
+
+   .line {
+       position: absolute;
+       width: 11%;
+       height: 90%;
+       background-color: #1895b48a;
+       top: 0;
+   }
+
+   .bg-img {
+       position: absolute;
+       right: 0%;
+       height: 65%;
+       width: 55%;
+       top: 20%;
+
+       img {
+           width: 100%;
+           height: 100%;
+       }
+   }
+}
+
+/* section 2  */
+.section-2 {
+   height: 800px;
+   width: 100%;
+}
+
+.section-2-content {
+   max-width: 1920px;
+   height: 100%;
+   margin: auto;
+   background-color: #f5f4f3;
+   position: relative;
+
+   .text-card2 {
+       height: 60%;
+       width: 30%;
+       background-color: rgba(255, 255, 255, 0.767);
+       box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+       position: absolute;
+       bottom: -80px;
+       left: 80px;
+       padding: 1.5%;
+       z-index: 2;
+
+       .type1 {
+           img {
+               float: right;
+               height: 45%;
+               width: 28%;
+               box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+               border-radius: 5px;
+               margin-left: 2%;
+           }
+       }
+
+       .type2 {
+           img {
+               float: left;
+               height: 45%;
+               width: 28%;
+               box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+               border-radius: 5px;
+               margin-right: 2%;
+           }
+       }
+
+       .both {
+           height: 38%;
+           width: 100%;
+           margin-top: 2%;
+           color: #222222d0;
+           text-align: justify;
+
+           h4 {
+               font-size: 1.5em;
+               color: #0e6980;
+           }
+       }
+
+       h3 {
+           text-transform: capitalize;
+           font-size: 2em;
+           color: #222;
+
+           span {
+               color: #0e6980;
+           }
+       }
+
+       h6 {
+           font-size: 1.1em;
+           color: #222222e0;
+           margin-top: 1%;
+       }
+   }
+
+   .text-card {
+       width: 55%;
+       height: 70%;
+       background-color: white;
+       box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+       position: absolute;
+       right: 8%;
+       top: 20%;
+       padding: 2%;
+       color: #222222c9;
+       font-size: 1.2em;
+
+       h2 {
+           font-size: 1.1em;
+           color: #222222ea;
+           margin-bottom: 1%;
+           height: 15%;
+           width: 100%;
+           border-right: #14819c 4px solid;
+       }
+
+       img {
+           float: left;
+           height: 40%;
+           width: 30%;
+           box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+           margin-right: 2%;
+       }
+   }
+
+   .white-card {
+       height: 50%;
+       width: 50%;
+       background-color: white;
+       box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   }
+
+   .title1 {
+       position: absolute;
+       top: 5%;
+       right: 10%;
+       text-transform: capitalize;
+       font-weight: bold;
+       font-size: 2em;
+
+       span {
+           color: #14819c;
+       }
+   }
+
+   .bg-blue {
+       width: 70%;
+       height: 70%;
+       background-color: #1895b48a;
+       position: absolute;
+       right: 10%;
+       bottom: 20%;
+   }
+
+   video {
+       width: 38%;
+       left: 7%;
+       position: absolute;
+       top: 0;
+   }
+}
+
+/* section 3  */
+.section-3 {
+   height: 700px;
+   width: 100%;
+}
+
+.section-3-content {
+   max-width: 1920px;
+   height: 100%;
+   margin: auto;
+   background-color: #f5f4f3;
+   position: relative;
+
+   .title2 {
+       position: absolute;
+       right: 80px;
+       z-index: 3;
+       bottom: 180px;
+       width: 25%;
+       height: 18%;
+
+       h2 {
+           font-size: 3em;
+           color: #222;
+           text-transform: capitalize;
+
+           span {
+               color: #14819c;
+           }
+       }
+
+       h3 {
+           color: #222222c4;
+           margin-top: 1%;
+       }
+   }
+
+   .text-card2 {
+       background-color: white;
+       height: 75%;
+       position: absolute;
+       right: 50px;
+       width: 30%;
+       bottom: -400px;
+       z-index: 5;
+       padding: 1.5%;
+       box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+
+       h3 {
+           color: #14819c;
+           text-transform: capitalize;
+           font-size: 1.5em;
+           margin-top: 2%;
+       }
+
+       p {
+           font-size: 1.2em;
+           color: #222222af;
+       }
+   }
+
+   .img2 {
+       position: absolute;
+       left: 80px;
+       height: 46%;
+       width: 26%;
+       bottom: -5px;
+       opacity: 70%;
+       box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+       img {
+           height: 100%;
+           width: 100%;
+       }
+   }
+
+   .title1 {
+       position: absolute;
+       z-index: 80;
+       top: 120px;
+       font-size: 2.1em;
+       left: 295px;
+       height: 15%;
+       border-left: white 5px solid;
+       padding-left: 1%;
+       width: 45%;
+       color: #222;
+   }
+
+   .bg-blue {
+       height: 100%;
+       width: 40%;
+       background-color: #1895b48a;
+       position: absolute;
+       left: 15%;
+       top: 0;
+   }
+
+   .text-card {
+       background-color: white;
+       width: 35%;
+       padding: 1.5%;
+       height: 50%;
+       right: 650px;
+       top: 250px;
+       z-index: 2;
+       position: absolute;
+       box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+       p {
+           color: #222222de;
+           font-size: 1.2em;
+           line-height: 130%;
+       }
+   }
+
+   .img1 {
+       position: absolute;
+       top: 0;
+       right: 8%;
+   }
+}
+
+/* section 4 */
+.section-4 {
+   height: 400px;
+   width: 100%;
+}
+
+.section-4-content {
+   max-width: 1920px;
+   height: 100%;
+   margin: auto;
+   background-color: #f5f4f3;
+   position: relative;
+
+   .card-div1 {
+       height: 70%;
+       width: 60%;
+       background-color: #333;
+       position: absolute;
+       left: 60px;
+       top: 80px;
+       text-transform: capitalize;
+       padding: 2.5%;
+       color: #eee;
+       padding-right: 100px;
+       font-size: 2em;
+   }
+
+   .bg-blue {
+       height: 100%;
+       width: 40%;
+       background-color: #1895b48a;
+       position: absolute;
+       left: 15%;
+       top: 0;
+   }
+}
+
+/* section 5 */
+.section-5 {
+   height: 350px;
+   width: 100%;
+}
+
+.section-5-content {
+   max-width: 1920px;
+   height: 100%;
+   margin: auto;
+   background-color: #F5f4f3;
+
+   .cards {
+       height: 95%;
+       width: 83%;
+       display: flex;
+       flex-wrap: wrap;
+
+       .all {
+           height: 85%;
+           width: 20%;
+           flex-direction: column;
+           margin: 2%;
+           padding: 1.2%;
+           background-color: white;
+           box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+           h3 {
+               color: #222222ec;
+               text-transform: capitalize;
+           }
+
+           img {
+               height: 50%;
+               width: 60%;
+               margin: 1%;
+               box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+           }
+
+           p {
+               color: #222222d3;
+               line-height: 100%;
+           }
+       }
+   }
+}
